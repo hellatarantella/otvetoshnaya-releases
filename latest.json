@@ -1,0 +1,15 @@
+{
+  "version": "0.3.28",
+  "notes": "Ответошная 0.3.28",
+  "pub_date": "2026-12-04T06:59:48Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRejA5SHZ5aVZ0aWtGOVZhY0QrV1ozcTAzd0E0MGpqNmVTQlN0TUY2OElnUENOcnFIR00xMlZBeS82d2NObW5uS3hDaWRQTC9mdkRxalpjOEVTcktqckVPaHFPRGtnQ2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY3NjE0CWZpbGU6b3R2ZXRvc2huYXlhXzAuMy4yOF9tYWMuYXBwLnRhci5negppVCtkcXZSazdFUHFBaXNza1JNQ3QrUjc2clVwb2dMUE9sbXBwWDBScXhtYitTbjBuajdmZkxua29yUE5SL3NDdUZUWVZ5TzNCOURlNVh6ay9qL0FCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/hellatarantella/otvetoshnaya-releases/main/otvetoshnaya_0.3.28_mac.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRejA5SHZ5aVZ0aWhteCtXU1ZZeEcyMUxsUm1vUGR3TFdoeXhqNzJmT3FlcC9oNTBlZC9qR1VFT08wa3ljS0xWejIwUlFtWitldkd6T1F6WUdrMHFtV0c4eHVHWmRHd2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY3NjE0CWZpbGU6b3R2ZXRvc2huYXlhXzAuMy4yOF93aW5kb3dzX3NldHVwLmV4ZQpoUmpzU0p0TW9NZGFXTVdyd21xVHFMazRJR3JXbi80SEJabU1ySzlPNWEyMEZUb1JRcEIwcGFOeGF4bDhEa0hmdEU0Zi9WWFhkbnY5MHRjUjkrWTdDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/hellatarantella/otvetoshnaya-releases/main/otvetoshnaya_0.3.28_windows_setup.exe"
+    }
+  }
+}
